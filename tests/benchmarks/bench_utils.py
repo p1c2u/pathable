@@ -11,12 +11,12 @@ import platform
 import statistics
 import sys
 import time
+from collections.abc import Callable
+from collections.abc import Iterable
+from collections.abc import Mapping
+from collections.abc import MutableMapping
 from dataclasses import dataclass
 from typing import Any
-from typing import Callable
-from typing import Iterable
-from typing import Mapping
-from typing import MutableMapping
 
 
 @dataclass(frozen=True)
