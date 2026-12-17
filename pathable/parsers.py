@@ -1,7 +1,7 @@
 """Pathable parsers module"""
 
 from collections.abc import Hashable
-from typing import Sequence
+from collections.abc import Sequence
 
 SEPARATOR = "/"
 

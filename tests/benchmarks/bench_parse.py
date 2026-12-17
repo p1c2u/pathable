@@ -1,7 +1,7 @@
 """Benchmarks for parsing and BasePath construction."""
 
 import argparse
-from typing import Iterable
+from collections.abc import Iterable
 
 from pathable.paths import BasePath
 

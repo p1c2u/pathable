@@ -8,8 +8,8 @@ These benchmarks avoid filesystem I/O (too noisy for CI) and focus on:
 """
 
 import argparse
+from collections.abc import Iterable
 from typing import Any
-from typing import Iterable
 
 from pathable.accessors import LookupAccessor
 from pathable.paths import LookupPath
